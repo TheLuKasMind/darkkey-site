@@ -1,0 +1,4 @@
+Options -Indexes
+<Files "backend.json">
+  Require all denied
+</Files>
